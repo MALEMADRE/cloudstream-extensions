@@ -38,7 +38,7 @@ subprojects {
 
     cloudstream {
         // GitHub kullanici adini ve repo adini buraya yaz
-        setRepo("MALEMADRE", "cloudstream-extensions")
+        setRepo("MALEMADRE", "cloudstream-extensions", "github")
     }
 
     android {
