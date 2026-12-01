@@ -1,0 +1,8 @@
+{
+  "name": "TR Dizi & Film Deposu",
+  "description": "CloudStream 3 icin 9 kaynakli Turkce dizi ve film eklenti deposu",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/plugins.json"
+  ]
+}
