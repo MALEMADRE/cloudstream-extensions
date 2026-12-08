@@ -1,0 +1,187 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.dizibox.live&sz=%size%",
+        "fileHash": "sha256-2253c0fe29e8a7fc2aa62fb5ea7dc125bd70f60fa38d27e7f15b94b9c62119e4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/MALEMADRE/cloudstream-extensions",
+        "fileSize": 19978,
+        "status": 3,
+        "language": "tr",
+        "authors": [
+            "MALEMADRE"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Dizibox",
+        "description": "Dizibox - Yabanci dizi ve sezon arsivi",
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/Dizibox.cs3",
+        "name": "Dizibox"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizimag.best&sz=%size%",
+        "fileHash": "sha256-b78252689f4fc78ad2af471432e664a663257f0356a5ecd2f74667635ced57fe",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/MALEMADRE/cloudstream-extensions",
+        "fileSize": 19982,
+        "status": 0,
+        "language": "tr",
+        "authors": [
+            "MALEMADRE"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "DiziMag",
+        "description": "DiziMag - Yabanci dizi ve film arsivi",
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/DiziMag.cs3",
+        "name": "DiziMag"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal1832.com&sz=%size%",
+        "fileHash": "sha256-991fd31c4dff9aa4caa5aacfcb34c44838645785ccaea910bc4fc2a6d2de00cf",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/MALEMADRE/cloudstream-extensions",
+        "fileSize": 20012,
+        "status": 3,
+        "language": "tr",
+        "authors": [
+            "MALEMADRE"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "Dizipal",
+        "description": "Dizipal - Yabanci ve yerli dizi/film arsivi",
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/Dizipal.cs3",
+        "name": "Dizipal"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizirella.one&sz=%size%",
+        "fileHash": "sha256-00efbcf0d36149954981b00f00275a25916495dbef6f815a6deb576fbb22bdc6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/MALEMADRE/cloudstream-extensions",
+        "fileSize": 19876,
+        "status": 3,
+        "language": "tr",
+        "authors": [
+            "MALEMADRE"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "DiziRella",
+        "description": "DiziRella - Yabanci dizi ve film arsivi (Domain uzantisini kontrol edin)",
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/DiziRella.cs3",
+        "name": "DiziRella"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://diziwatch.net&sz=%size%",
+        "fileHash": "sha256-afe9763ecb1278fb0b7d0ce2166f27a0c27e4e71e24ca55b3dea503b54d4909b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/MALEMADRE/cloudstream-extensions",
+        "fileSize": 19916,
+        "status": 0,
+        "language": "tr",
+        "authors": [
+            "MALEMADRE"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 2,
+        "internalName": "Diziwatch",
+        "description": "Diziwatch - Dizi ve anime arsivi (Guncel domaini mainUrl alanina girin)",
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/Diziwatch.cs3",
+        "name": "Diziwatch"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://filmmakinesi.to&sz=%size%",
+        "fileHash": "sha256-2359b67a71db96e6c17489fee6a0a20184ff5f166db87b0495873d39a619640b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/MALEMADRE/cloudstream-extensions",
+        "fileSize": 19992,
+        "status": 0,
+        "language": "tr",
+        "authors": [
+            "MALEMADRE"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "FilmMakinesi",
+        "description": "FilmMakinesi - HD ve 4K film arsivi",
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/FilmMakinesi.cs3",
+        "name": "FilmMakinesi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.fullhdfilmizlesene.now&sz=%size%",
+        "fileHash": "sha256-3590e13ca11f430101dcf9ef8ab606cf339d548359be7412dcf2597940f047f7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/MALEMADRE/cloudstream-extensions",
+        "fileSize": 20081,
+        "status": 3,
+        "language": "tr",
+        "authors": [
+            "MALEMADRE"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "FullHDFilmIzlesene",
+        "description": "FullHDFilmIzlesene - Full HD film izleme arsivi",
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/FullHDFilmIzlesene.cs3",
+        "name": "FullHDFilmIzlesene"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.hdfilmcehennemi.nl&sz=%size%",
+        "fileHash": "sha256-6615631f8df4b7a19c143bff7549b254e7a26f35bbb131f10e3c31516bf4a865",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/MALEMADRE/cloudstream-extensions",
+        "fileSize": 20065,
+        "status": 0,
+        "language": "tr",
+        "authors": [
+            "MALEMADRE"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "HDFilmCehennemi",
+        "description": "HDFilmCehennemi - HD film ve yabanci dizi arsivi",
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/HDFilmCehennemi.cs3",
+        "name": "HDFilmCehennemi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://jetfilmizle.eu&sz=%size%",
+        "fileHash": "sha256-e589ad8248995a9ff06ce42fef02b4c59f74488d50343245e1863fb37ea86e79",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/MALEMADRE/cloudstream-extensions",
+        "fileSize": 19992,
+        "status": 3,
+        "language": "tr",
+        "authors": [
+            "MALEMADRE"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "JetFilmizle",
+        "description": "JetFilmizle - Turkce dublaj ve altyazili film arsivi",
+        "url": "https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/builds/JetFilmizle.cs3",
+        "name": "JetFilmizle"
+    }
+]
