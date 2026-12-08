@@ -6,7 +6,7 @@ import org.jsoup.nodes.Element
 import java.net.URLEncoder
 
 class DiziRellaProvider : MainAPI() {
-    override var mainUrl = "https://dizirella.net"
+    override var mainUrl = "https://dizirella.one"
     override var name = "DiziRella"
     override val hasMainPage = true
     override var lang = "tr"

@@ -6,7 +6,7 @@ import org.jsoup.nodes.Element
 import java.net.URLEncoder
 
 class DiziMagProvider : MainAPI() {
-    override var mainUrl = "https://dizimag.onl"
+    override var mainUrl = "https://dizimag.best"
     override var name = "DiziMag"
     override val hasMainPage = true
     override var lang = "tr"

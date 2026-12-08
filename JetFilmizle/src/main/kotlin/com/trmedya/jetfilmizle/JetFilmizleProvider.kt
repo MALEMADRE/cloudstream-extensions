@@ -6,7 +6,7 @@ import org.jsoup.nodes.Element
 import java.net.URLEncoder
 
 class JetFilmizleProvider : MainAPI() {
-    override var mainUrl = "https://jetfilmizle.now"
+    override var mainUrl = "https://jetfilmizle.eu"
     override var name = "JetFilmizle"
     override val hasMainPage = true
     override var lang = "tr"

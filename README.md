@@ -1,31 +1,41 @@
 # CloudStream TR Dizi & Film Deposu
 
-Bu depo, 9 Turkce dizi ve film kaynagi icin hazirlanmis CloudStream 3 eklenti projesini ve otomatik GitHub Actions derleme akisini icerir.
+9 Turkce dizi ve film kaynagi icin CloudStream 3 eklenti projesi. `main` dalina her push'ta GitHub Actions eklentileri derleyip `builds` dalina yayinlar.
 
-## Icerilen Eklentiler
+## CloudStream'e Ekleme
 
-| # | Eklenti | Kaynak URL | Durum |
+CloudStream -> **Ayarlar -> Eklentiler -> Depo Ekle** bolumune su adresi yapistir:
+
+```
+https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/main/repo.json
+```
+
+## Eklentiler ve Durumlari
+
+Son kontrol: 2026-12-09
+
+| Eklenti | Adres | Durum | Not |
 |---|---|---|---|
-| 1 | Dizipal | `https://dizipal1829.com` | Aktif |
-| 2 | Dizibox | `https://www.dizibox.live` | Aktif |
-| 3 | HDFilmCehennemi | `https://www.hdfilmcehennemi.nl` | Aktif |
-| 4 | JetFilmizle | `https://jetfilmizle.now` | Aktif |
-| 5 | Diziwatch | `https://diziwatch.net` *(guncel domaini girin)* | Beta |
-| 6 | FullHDFilmIzlesene | `https://www.fullhdfilmizlesene.now` | Aktif |
-| 7 | FilmMakinesi | `https://filmmakinesi.to` | Aktif |
-| 8 | DiziMag | `https://dizimag.onl` | Aktif |
-| 9 | DiziRella | `https://dizirella.net` *(uzantiyi dogrulayin)* | Beta |
+| Dizibox | `https://www.dizibox.live` | Beta | Site acik; sadece dizi arsivi listeleniyor, oynatici JS ile yukleniyor |
+| Dizipal | `https://dizipal1832.com` | Beta | Adres degisti (1829 -> 1832); sayfa yapisi farkli |
+| DiziRella | `https://dizirella.one` | Beta | Adres degisti (.net -> .one); secicileri eslesmiyor |
+| FullHDFilmIzlesene | `https://www.fullhdfilmizlesene.now` | Beta | Arama ve kategoriler calisiyor, oynatici JS ile yukleniyor |
+| JetFilmizle | `https://jetfilmizle.eu` | Beta | Adres degisti (.now -> .eu); secicileri eslesmiyor |
+| DiziMag | `https://dizimag.best` | Bakimda | Adres degisti (.onl -> .best); site su an yanit vermiyor (522) |
+| Diziwatch | `https://diziwatch.net` | Bakimda | Alan adi artik calismiyor |
+| FilmMakinesi | `https://filmmakinesi.to` | Bakimda | Site otomatik istekleri engelliyor (403) |
+| HDFilmCehennemi | `https://www.hdfilmcehennemi.nl` | Bakimda | Cloudflare dogrulamasi istiyor |
 
-## Kurulum Adimlari
+## Guncelleme
 
-1. **Depo Bilgileri Hazir:** `repo.json` ve `build.gradle.kts` dosyalari `https://github.com/MALEMADRE/cloudstream-extensions` deposu icin yapilandirildi.
-3. **Domain Kontrolleri:**
-   - `Diziwatch/src/main/kotlin/com/trmedya/diziwatch/DiziwatchProvider.kt` icindeki `mainUrl` satirini aktif adresle guncelle.
-   - `DiziRella/src/main/kotlin/com/trmedya/dizirella/DiziRellaProvider.kt` icindeki `mainUrl` uzantisini (`.net`, `.nl`, `.now` vb.) kontrol et.
-4. **GitHub Actions Iznini Ac:**
-   - GitHub reponda **Settings -> Actions -> General -> Workflow permissions** bolumunden **Read and write permissions** secenegini isaretle ve kaydet.
-5. **Dosyalari `main` Dalina Yukle:**
-   - Dosyalari `main` dalina gonderdiginde Actions sekmesinde **Build CloudStream Plugins** otomatik calisir, `.cs3` dosyalarini ve `plugins.json` dosyasini `builds` dalina yazar.
-6. **CloudStream Uygulamasina Ekle:**
-   - `repo.json` dosyasinin GitHub **Raw** adresini kopyala: `https://raw.githubusercontent.com/MALEMADRE/cloudstream-extensions/main/repo.json`
-   - CloudStream -> **Ayarlar -> Eklentiler -> Depo Ekle** menusune yapistir.
+Bir sitenin adresi degistiginde:
+
+1. `<Eklenti>/src/main/kotlin/.../<Eklenti>Provider.kt` icindeki `mainUrl` satirini yeni adresle degistir.
+2. `<Eklenti>/build.gradle.kts` icindeki `version` numarasini bir artir.
+3. `main` dalina push et; Actions yeni paketi otomatik yayinlar.
+
+## Derleme Ayarlari
+
+- Kotlin 2.4.21 (CloudStream kutuphanesi Kotlin 2.4 ile derleniyor)
+- `setRepo("MALEMADRE", "cloudstream-extensions", "github")`
+- jsoup icin `org.jspecify:jspecify` derleme bagimliligi
